@@ -1,0 +1,8 @@
+(fp_lib_table
+  (lib (name Alps_MX_Stabilizers)(type KiCad)(uri ${KIPRJMOD}/MX_V2/Alps_MX_Stabilizers.pretty)(options "")(descr ""))
+  (lib (name Gateron_KS33_Hotswap)(type KiCad)(uri ${KIPRJMOD}/MX_V2/Gateron_KS33_Hotswap.pretty)(options "")(descr ""))
+  (lib (name Kailh_PG1353_Hotswap)(type KiCad)(uri ${KIPRJMOD}/MX_V2/Kailh_PG1353_Hotswap.pretty)(options "")(descr ""))
+  (lib (name MX_Hotswap)(type KiCad)(uri ${KIPRJMOD}/MX_V2/MX_Hotswap.pretty)(options "")(descr ""))
+  (lib (name MX_Solderable)(type KiCad)(uri ${KIPRJMOD}/MX_V2/MX_Solderable.pretty)(options "")(descr ""))
+  (lib (name random-keyboard-parts)(type KiCad)(uri ${KIPRJMOD}/random-keyboard-parts.pretty)(options "")(descr ""))
+)
