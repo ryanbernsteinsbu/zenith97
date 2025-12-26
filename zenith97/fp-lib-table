@@ -5,4 +5,5 @@
   (lib (name MX_Hotswap)(type KiCad)(uri ${KIPRJMOD}/MX_V2/MX_Hotswap.pretty)(options "")(descr ""))
   (lib (name MX_Solderable)(type KiCad)(uri ${KIPRJMOD}/MX_V2/MX_Solderable.pretty)(options "")(descr ""))
   (lib (name random-keyboard-parts)(type KiCad)(uri ${KIPRJMOD}/random-keyboard-parts.pretty)(options "")(descr ""))
+  (lib (name SM04B-SRSS-TB_LF__SN_)(type KiCad)(uri ${KIPRJMOD}/SM04B-SRSS-TB_LF__SN_)(options "")(descr ""))
 )

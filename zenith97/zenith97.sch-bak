@@ -1,0 +1,379 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L MCU_Microchip_ATmega:ATmega32U4-AU U?
+U 1 1 6949C018
+P 3400 3450
+F 0 "U?" H 3400 1561 50  0000 C CNN
+F 1 "ATmega32U4-AU" H 3400 1470 50  0000 C CNN
+F 2 "Package_QFP:TQFP-44_10x10mm_P0.8mm" H 3400 3450 50  0001 C CIN
+F 3 "http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-7766-8-bit-AVR-ATmega16U4-32U4_Datasheet.pdf" H 3400 3450 50  0001 C CNN
+	1    3400 3450
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR?
+U 1 1 694A531F
+P 3300 1400
+F 0 "#PWR?" H 3300 1250 50  0001 C CNN
+F 1 "+5V" H 3315 1573 50  0000 C CNN
+F 2 "" H 3300 1400 50  0001 C CNN
+F 3 "" H 3300 1400 50  0001 C CNN
+	1    3300 1400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3500 1650 3500 1550
+Wire Wire Line
+	3500 1550 3400 1550
+Wire Wire Line
+	3300 1400 3300 1550
+Wire Wire Line
+	3300 1650 3300 1550
+Connection ~ 3300 1550
+Wire Wire Line
+	3400 1650 3400 1550
+Connection ~ 3400 1550
+Wire Wire Line
+	3400 1550 3300 1550
+$Comp
+L power:GND #PWR?
+U 1 1 694A6C33
+P 2950 5350
+F 0 "#PWR?" H 2950 5100 50  0001 C CNN
+F 1 "GND" H 2955 5177 50  0000 C CNN
+F 2 "" H 2950 5350 50  0001 C CNN
+F 3 "" H 2950 5350 50  0001 C CNN
+	1    2950 5350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2950 5350 3300 5350
+Wire Wire Line
+	3400 5350 3400 5250
+Wire Wire Line
+	3300 5250 3300 5350
+Connection ~ 3300 5350
+Wire Wire Line
+	3300 5350 3400 5350
+$Comp
+L Device:R_Small R?
+U 1 1 694A7EEF
+P 4450 4050
+F 0 "R?" V 4254 4050 50  0000 C CNN
+F 1 "10k" V 4345 4050 50  0000 C CNN
+F 2 "" H 4450 4050 50  0001 C CNN
+F 3 "~" H 4450 4050 50  0001 C CNN
+	1    4450 4050
+	0    1    1    0   
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 694A8C99
+P 4750 4050
+F 0 "#PWR?" H 4750 3800 50  0001 C CNN
+F 1 "GND" H 4755 3877 50  0000 C CNN
+F 2 "" H 4750 4050 50  0001 C CNN
+F 3 "" H 4750 4050 50  0001 C CNN
+	1    4750 4050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4000 4050 4350 4050
+Wire Wire Line
+	4550 4050 4750 4050
+$Comp
+L Device:C_Small C?
+U 1 1 694ACC95
+P 2450 3350
+F 0 "C?" H 2542 3396 50  0000 L CNN
+F 1 "1uF" H 2542 3305 50  0000 L CNN
+F 2 "" H 2450 3350 50  0001 C CNN
+F 3 "~" H 2450 3350 50  0001 C CNN
+	1    2450 3350
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 694ADCCC
+P 2450 3600
+F 0 "#PWR?" H 2450 3350 50  0001 C CNN
+F 1 "GND" H 2455 3427 50  0000 C CNN
+F 2 "" H 2450 3600 50  0001 C CNN
+F 3 "" H 2450 3600 50  0001 C CNN
+	1    2450 3600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2450 3450 2450 3600
+Wire Wire Line
+	2450 3250 2800 3250
+$Comp
+L Device:C_Small C?
+U 1 1 694AE9EF
+P 1350 4300
+F 0 "C?" H 1442 4346 50  0000 L CNN
+F 1 "0.1uF" H 1442 4255 50  0000 L CNN
+F 2 "" H 1350 4300 50  0001 C CNN
+F 3 "~" H 1350 4300 50  0001 C CNN
+	1    1350 4300
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C_Small C?
+U 1 1 694AF646
+P 1750 4300
+F 0 "C?" H 1842 4346 50  0000 L CNN
+F 1 "0.1uF" H 1842 4255 50  0000 L CNN
+F 2 "" H 1750 4300 50  0001 C CNN
+F 3 "~" H 1750 4300 50  0001 C CNN
+	1    1750 4300
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C_Small C?
+U 1 1 694B006E
+P 950 4300
+F 0 "C?" H 1042 4346 50  0000 L CNN
+F 1 "0.1uF" H 1042 4255 50  0000 L CNN
+F 2 "" H 950 4300 50  0001 C CNN
+F 3 "~" H 950 4300 50  0001 C CNN
+	1    950  4300
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C_Small C?
+U 1 1 694B3734
+P 2150 4300
+F 0 "C?" H 2242 4346 50  0000 L CNN
+F 1 "10uF" H 2242 4255 50  0000 L CNN
+F 2 "" H 2150 4300 50  0001 C CNN
+F 3 "~" H 2150 4300 50  0001 C CNN
+	1    2150 4300
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR?
+U 1 1 694B3D51
+P 1600 4050
+F 0 "#PWR?" H 1600 3900 50  0001 C CNN
+F 1 "+5V" H 1615 4223 50  0000 C CNN
+F 2 "" H 1600 4050 50  0001 C CNN
+F 3 "" H 1600 4050 50  0001 C CNN
+	1    1600 4050
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 694B42E1
+P 1600 4600
+F 0 "#PWR?" H 1600 4350 50  0001 C CNN
+F 1 "GND" H 1605 4427 50  0000 C CNN
+F 2 "" H 1600 4600 50  0001 C CNN
+F 3 "" H 1600 4600 50  0001 C CNN
+	1    1600 4600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	950  4200 950  4050
+Wire Wire Line
+	950  4050 1350 4050
+Wire Wire Line
+	1350 4200 1350 4050
+Connection ~ 1350 4050
+Wire Wire Line
+	1350 4050 1600 4050
+Wire Wire Line
+	2150 4200 2150 4050
+Wire Wire Line
+	2150 4050 1750 4050
+Connection ~ 1600 4050
+Wire Wire Line
+	1750 4200 1750 4050
+Connection ~ 1750 4050
+Wire Wire Line
+	1750 4050 1600 4050
+Wire Wire Line
+	950  4400 950  4600
+Wire Wire Line
+	950  4600 1350 4600
+Wire Wire Line
+	2150 4400 2150 4600
+Wire Wire Line
+	2150 4600 1750 4600
+Connection ~ 1600 4600
+Wire Wire Line
+	1350 4400 1350 4600
+Connection ~ 1350 4600
+Wire Wire Line
+	1350 4600 1600 4600
+Wire Wire Line
+	1750 4400 1750 4600
+Connection ~ 1750 4600
+Wire Wire Line
+	1750 4600 1600 4600
+$Comp
+L power:+5V #PWR?
+U 1 1 694B6D27
+P 2250 2750
+F 0 "#PWR?" H 2250 2600 50  0001 C CNN
+F 1 "+5V" H 2265 2923 50  0000 C CNN
+F 2 "" H 2250 2750 50  0001 C CNN
+F 3 "" H 2250 2750 50  0001 C CNN
+	1    2250 2750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2250 2750 2800 2750
+$Comp
+L Device:Crystal_GND24_Small Y?
+U 1 1 694B8754
+P 2250 2250
+F 0 "Y?" V 2204 2394 50  0000 L CNN
+F 1 "16MHz" V 2295 2394 50  0000 L CNN
+F 2 "" H 2250 2250 50  0001 C CNN
+F 3 "~" H 2250 2250 50  0001 C CNN
+	1    2250 2250
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2250 2150 2800 2150
+Wire Wire Line
+	2800 2350 2250 2350
+$Comp
+L Device:C_Small C?
+U 1 1 694BC20D
+P 1950 2000
+F 0 "C?" V 1721 2000 50  0000 C CNN
+F 1 "22pF" V 1812 2000 50  0000 C CNN
+F 2 "" H 1950 2000 50  0001 C CNN
+F 3 "~" H 1950 2000 50  0001 C CNN
+	1    1950 2000
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C_Small C?
+U 1 1 694BD5B9
+P 1950 2350
+F 0 "C?" V 1721 2350 50  0000 C CNN
+F 1 "22pF" V 1812 2350 50  0000 C CNN
+F 2 "" H 1950 2350 50  0001 C CNN
+F 3 "~" H 1950 2350 50  0001 C CNN
+	1    1950 2350
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2150 2250 2150 2450
+Wire Wire Line
+	2150 2550 1850 2550
+Wire Wire Line
+	2350 2250 2350 2450
+Wire Wire Line
+	2350 2450 2150 2450
+Connection ~ 2150 2450
+Wire Wire Line
+	2150 2450 2150 2550
+Wire Wire Line
+	2250 2150 2250 2000
+Wire Wire Line
+	2250 2000 2050 2000
+Connection ~ 2250 2150
+Wire Wire Line
+	1850 2000 1850 2350
+Wire Wire Line
+	1850 2350 1850 2550
+Connection ~ 1850 2350
+Wire Wire Line
+	2050 2350 2250 2350
+Connection ~ 2250 2350
+$Comp
+L power:GND #PWR?
+U 1 1 694C2125
+P 1850 2550
+F 0 "#PWR?" H 1850 2300 50  0001 C CNN
+F 1 "GND" H 1855 2377 50  0000 C CNN
+F 2 "" H 1850 2550 50  0001 C CNN
+F 3 "" H 1850 2550 50  0001 C CNN
+	1    1850 2550
+	1    0    0    -1  
+$EndComp
+Connection ~ 1850 2550
+$Comp
+L power:GND #PWR?
+U 1 1 694C2B26
+P 2200 1650
+F 0 "#PWR?" H 2200 1400 50  0001 C CNN
+F 1 "GND" H 2205 1477 50  0000 C CNN
+F 2 "" H 2200 1650 50  0001 C CNN
+F 3 "" H 2200 1650 50  0001 C CNN
+	1    2200 1650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Switch:SW_Push SW?
+U 1 1 694C3872
+P 2400 1600
+F 0 "SW?" H 2400 1885 50  0000 C CNN
+F 1 "SW_Push" H 2400 1794 50  0000 C CNN
+F 2 "" H 2400 1800 50  0001 C CNN
+F 3 "~" H 2400 1800 50  0001 C CNN
+	1    2400 1600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2200 1600 2200 1650
+$Comp
+L Device:R_Small R?
+U 1 1 694C86E9
+P 2700 1450
+F 0 "R?" H 2759 1496 50  0000 L CNN
+F 1 "10k" H 2759 1405 50  0000 L CNN
+F 2 "" H 2700 1450 50  0001 C CNN
+F 3 "~" H 2700 1450 50  0001 C CNN
+	1    2700 1450
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR?
+U 1 1 694C929F
+P 2700 1300
+F 0 "#PWR?" H 2700 1150 50  0001 C CNN
+F 1 "+5V" H 2715 1473 50  0000 C CNN
+F 2 "" H 2700 1300 50  0001 C CNN
+F 3 "" H 2700 1300 50  0001 C CNN
+	1    2700 1300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2700 1300 2700 1350
+Wire Wire Line
+	2600 1600 2700 1600
+Wire Wire Line
+	2700 1600 2700 1550
+Wire Wire Line
+	2800 1600 2700 1600
+Wire Wire Line
+	2800 1600 2800 1950
+Connection ~ 2700 1600
+Text GLabel 2600 2950 0    50   Input ~ 0
+D+
+Text GLabel 2600 3050 0    50   Input ~ 0
+D-
+Wire Wire Line
+	2800 3050 2600 3050
+Wire Wire Line
+	2800 2950 2600 2950
+$EndSCHEMATC
